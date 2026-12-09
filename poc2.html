@@ -10,7 +10,7 @@ rep('stage=p2-immediate&origin='+encodeURIComponent(location.origin));
 function post(o){try{window.ReactNativeWebView.postMessage(JSON.stringify(o));return true}catch(e){return false}}
 window.addEventListener('load',function(){
 rep('stage=p2-load');
-rep('stage=p2-post1-'+post({type:'signUp'}));
+rep('stage=p2-post1-'+post({type:'signUp'}));rep('stage=p2-post-loaded-'+post({type:'loaded'}));rep('stage=p2-post-theme-'+post({type:'theme',data:{theme:'light',statusBar:{backgroundColor:'#000000'},appMenu:{backgroundColor:'#111111'}}}));
 setTimeout(function(){rep('stage=p2-post2-'+post({type:'signUp',data:{}}))},3000);
 setTimeout(function(){rep('stage=p2-post3-'+post({type:'signUp',data:{referrer:'x'}}));rep('stage=p2-pending='+encodeURIComponent(String(window.pendingEvents||'')).slice(0,300))},7000);
 });
